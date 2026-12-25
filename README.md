@@ -102,7 +102,6 @@ Navigate to `http://localhost:3000` and connect your MetaMask wallet.
 
 Built by **Deevanshu Aggarwal** and **Nitish Rai** — CSE student at Bennett University, actively seeking internships in full-stack and Web3 engineering.
 
-- 🔗 **LinkedIn:** [linkedin.com/in/nitish-rai-dev](https://linkedin.com/in/nitish-rai-dev)
 - 📧 **Email:** deevanshuaggarwal777@gmail.com  || mailnr7000@gmail.com  
 
 ---
